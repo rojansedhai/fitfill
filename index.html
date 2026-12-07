@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FitFill: Job Application Autofill &amp; Resume Match for Chrome</title>
+  <meta name="description" content="Fill job applications in one click and see how well your resume matches each job. Works on 120+ job sites. Your data stays in your browser." />
+  <meta property="og:title" content="FitFill: Job Application Autofill &amp; Resume Match for Chrome" />
+  <meta property="og:description" content="Fill job applications in one click and see how well your resume matches each job. Works on 120+ job sites. Your data stays in your browser." />
+  <meta property="og:image" content="assets/img/og.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html"><i aria-hidden="true"></i>FitFill</a>
+      <nav aria-label="Main"><a href="index.html#how">How it works</a><a href="index.html#pricing">Pricing</a><a href="index.html#faq">FAQ</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>Fill job applications in one click. See how well you fit first.</h1>
+          <p class="lede">FitFill is a Chrome extension that fills application forms from your saved profile and compares each job with your resume, so you apply faster and to the right jobs. Everything stays in your browser.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#pricing" data-store-link>Coming soon to the Chrome Web Store</a>
+            <a class="btn" href="#how">See how it works</a>
+          </div>
+        </div>
+        <div class="hero-card" aria-label="Example: FitFill checking a job">
+          <div class="job">Cloud Support Engineer</div>
+          <div class="where">Example job on Greenhouse</div>
+          <div class="score-row"><span class="score" id="demoScore">78%</span><b>Strong match</b></div>
+          <div class="tape" role="img" aria-label="Resume match 78 percent"><div class="tape-fill" id="demoTape" style="--v: 78"></div></div>
+          <div class="chips">
+            <span class="chip req">terraform</span><span class="chip req">kubernetes</span>
+            <span class="chip hit">aws</span><span class="chip hit">linux</span><span class="chip hit">python</span>
+          </div>
+          <span class="btn btn-primary fill" aria-hidden="true">Fill this application <kbd>Alt+Shift+F</kbd></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="how">
+      <div class="wrap">
+        <h2>From job posting to submitted application, faster</h2>
+        <p class="intro">Set up once in about two minutes. After that, every application takes a click and a quick review.</p>
+        <ol class="steps">
+          <li><h3>Add your details and resume</h3><p>Save your contact details, links and common answers, and import your resume (PDF, Word or text). It's stored only in your browser.</p></li>
+          <li><h3>Check your fit</h3><p>Open any job posting. FitFill shows your match and the skills the job asks for that your resume doesn't mention, with required ones marked.</p></li>
+          <li><h3>Fill, review, submit</h3><p>Press Fill this application. FitFill fills the fields it knows and highlights them. You check everything and submit yourself.</p></li>
+        </ol>
+
+        <div class="feature">
+          <div>
+            <h3>Know your match before you apply</h3>
+            <p>The match is drawn as a tape measure: how much of the job your resume covers. Skills under "Requirements" count more than "Nice to have", so the score reflects what employers screen for.</p>
+            <ul><li>Missing skills, with required ones highlighted</li><li>How long ago the job was posted</li><li>Copy the missing skills to update your resume</li></ul>
+          </div>
+          <div class="shot"><img src="assets/img/match.webp" width="1280" height="800" alt="The FitFill panel on a job page showing a 78 percent match, missing skills and the Fill this application button" loading="lazy" /></div>
+        </div>
+
+        <div class="feature flip">
+          <div>
+            <h3>Track every application</h3>
+            <p>Every job you fill is saved to a simple tracker. Update the status as you hear back (Applied, Interview, Offer or Rejected) and export it as a spreadsheet.</p>
+          </div>
+          <div class="shot"><img src="assets/img/tracker.webp" width="1280" height="800" alt="The FitFill tracker listing jobs with match scores and statuses" loading="lazy" /></div>
+        </div>
+
+        <div class="facts">
+          <div><b>Works where you apply</b><p>120+ job sites: Workday, Greenhouse, Lever, LinkedIn, Indeed, Naukri, Merojob and more, plus most company career pages.</p></div>
+          <div><b>Private by design</b><p>Your profile, resume and tracker never leave your browser. No account, no tracking, no ads.</p></div>
+          <div><b>You stay in control</b><p>FitFill never submits for you, never overwrites what you typed, and skips fields it isn't sure about.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block pricing" id="pricing">
+      <div class="wrap">
+        <h2>Pricing</h2>
+        <p class="intro">Start free. Upgrade if you apply to more than a few jobs a day.</p>
+        <div class="plans">
+          <div class="plan">
+            <h3>Free</h3>
+            <div class="price">$0</div>
+            <ul><li>10 application fills per day</li><li>Unlimited match scores</li><li>Application tracker</li><li>Resume import</li></ul>
+            <a class="btn" href="#how">Get started free</a>
+          </div>
+          <div class="plan featured">
+            <h3>Pro monthly</h3>
+            <div class="price">$5 <span>per month</span></div>
+            <ul><li>Unlimited application fills</li><li>Everything in Free</li><li>Billed monthly, cancel any time</li><li>Use on up to 2 computers</li></ul>
+            <a class="btn btn-primary" href="#buy">How to buy</a>
+          </div>
+          <div class="plan">
+            <h3>Pro lifetime</h3>
+            <div class="price">$29 <span>one time</span></div>
+            <ul><li>Unlimited application fills</li><li>Everything in Free</li><li>Pay once, no renewals</li><li>Use on up to 2 computers</li></ul>
+            <a class="btn" href="#buy">How to buy</a>
+          </div>
+        </div>
+        <p class="price-notes" id="buy">Prices are in US dollars. Applicable sales tax or VAT is added at checkout based on your location. Buy Pro from the <b>Plan</b> tab in FitFill's settings: checkout is handled by Dodo Payments, our merchant of record, and your licence key is emailed to you straight away. Paste it into the Plan tab to unlock Pro. Pro monthly renews every month until you cancel. Refunds are available within 14 days; see the <a href="refunds.html">Refund and Cancellation Policy</a>.</p>
+      </div>
+    </section>
+
+    <section class="block" id="faq">
+      <div class="wrap">
+        <h2>Questions</h2>
+        <div class="faq">
+          <details><summary>Does FitFill submit applications for me?</summary><p>No. FitFill fills the fields it can match to your profile and highlights them. You review everything, attach your resume file, answer the remaining questions and press submit yourself.</p></details>
+          <details><summary>Where is my data stored?</summary><p>Only in your browser, using Chrome's local storage. FitFill has no account system, server or analytics. The only thing ever sent anywhere is your Pro licence key, to Dodo Payments, to check that it's valid. Details are in the <a href="privacy.html">Privacy Policy</a>.</p></details>
+          <details><summary>Which job sites does it work on?</summary><p>FitFill shows its button automatically on 120+ job sites, including Workday, Greenhouse, Lever, Ashby, iCIMS, Taleo, LinkedIn, Indeed, Glassdoor, Naukri, Bayt, SEEK and Merojob. On any other site, click the FitFill icon in Chrome's toolbar.</p></details>
+          <details><summary>How does the licence key work?</summary><p>After you buy Pro, Dodo Payments emails you a licence key. Paste it into the Plan tab in FitFill's settings. One key works on up to 2 computers, and you can move it with "Remove from this computer".</p></details>
+          <details><summary>How do I cancel or get a refund?</summary><p>Cancel Pro monthly any time from the link in your Dodo Payments receipt email, or email us. You keep Pro until the end of the period you paid for. Refunds are available within 14 days of a charge: see the <a href="refunds.html">Refund and Cancellation Policy</a>.</p></details>
+          <details><summary>Who makes FitFill?</summary><p>FitFill is made by Rojan Sedhai, an independent developer in Lalitpur, Nepal. You can reach me at <a href="mailto:compressxdev@gmail.com">compressxdev@gmail.com</a>.</p></details>
+        </div>
+      </div>
+    </section>
+    <script>
+      // One moment of motion: the tape measures out when the page loads.
+      (function () {
+        var t = document.getElementById("demoTape"), s = document.getElementById("demoScore");
+        if (!t || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        t.style.setProperty("--v", 0); s.textContent = "0%";
+        requestAnimationFrame(function () { requestAnimationFrame(function () { t.style.setProperty("--v", 78); }); });
+        var start = performance.now();
+        (function tick(now) { var p = Math.min(1, (now - start) / 900); s.textContent = Math.round(78 * (1 - Math.pow(1 - p, 3))) + "%"; if (p < 1) requestAnimationFrame(tick); })(start);
+      })();
+    </script>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html"><i aria-hidden="true"></i>FitFill</a>
+        <p>A Chrome extension that fills job applications and shows how well each job matches your resume.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="index.html#how">How it works</a></li>
+          <li><a href="index.html#pricing">Pricing</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Policies and support</h2>
+        <ul>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="refunds.html">Refund and Cancellation Policy</a></li>
+          <li><a href="contact.html">Contact: compressxdev@gmail.com</a></li>
+        </ul>
+      </div>
+      <p class="legal">© 2026 Rojan Sedhai, Lalitpur, Nepal. FitFill is made and sold by Rojan Sedhai. Payments are processed by Dodo Payments, the merchant of record for FitFill Pro purchases.</p>
+    </div>
+  </footer>
+</body>
+</html>

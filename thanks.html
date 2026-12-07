@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thanks for getting FitFill Pro</title>
+  <meta name="description" content="Your FitFill Pro licence key and how to activate it." />
+  <meta property="og:title" content="Thanks for getting FitFill Pro" />
+  <meta property="og:description" content="Your FitFill Pro licence key and how to activate it." />
+  <meta property="og:image" content="assets/img/og.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html"><i aria-hidden="true"></i>FitFill</a>
+      <nav aria-label="Main"><a href="index.html#how">How it works</a><a href="index.html#pricing">Pricing</a><a href="index.html#faq">FAQ</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <article class="page"><div class="wrap">
+      <h1>Thanks for getting FitFill Pro</h1>
+      <p class="updated" id="intro">Your licence key is below. It's also in the email from Dodo Payments.</p>
+      <div class="contact-card" id="keyRow">
+        <p class="muted">Your licence key</p>
+        <p style="display:flex;gap:8px;margin-top:6px;flex-wrap:wrap"><code id="key" style="flex:1;font:16px ui-monospace,Consolas,monospace;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);overflow-wrap:anywhere"></code><button class="btn btn-primary" type="button" id="copy">Copy</button></p>
+      </div>
+      <h2>Turn on Pro</h2>
+      <ol>
+        <li>Click the FitFill icon in Chrome's toolbar, then <b>Get Pro</b>, or open FitFill's settings and choose <b>Plan</b>.</li>
+        <li>Paste your key and press <b>Activate Pro</b>.</li>
+      </ol>
+      <p>Keep the email with your key: you'll need it to use Pro on another computer. Questions? <a href="contact.html">Contact me</a>.</p>
+    </div></article>
+    <script>
+      (function () {
+        var params = new URLSearchParams(location.search);
+        var keys = (params.get("license_key") || "").split(",").map(function (k) { return k.trim(); }).filter(function (k) { return /^[A-Za-z0-9_.-]{4,200}$/.test(k); });
+        var keyEl = document.getElementById("key");
+        if (keys.length) {
+          keyEl.textContent = keys[0];
+          if (keys.length > 1) document.getElementById("intro").textContent = "You bought " + keys.length + " keys; they're all in your email. The first one is below.";
+          history.replaceState(null, "", location.pathname); // keep the key out of history and shared links
+        } else {
+          document.getElementById("keyRow").hidden = true;
+          document.getElementById("intro").textContent = "Your payment went through. Your licence key is on its way to your email.";
+        }
+        document.getElementById("copy").addEventListener("click", function (e) {
+          navigator.clipboard.writeText(keyEl.textContent).then(function () { e.target.textContent = "Copied"; }, function () { getSelection().selectAllChildren(keyEl); e.target.textContent = "Press Ctrl+C"; });
+        });
+      })();
+    </script>
+  </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div>
+        <a class="brand" href="index.html"><i aria-hidden="true"></i>FitFill</a>
+        <p>A Chrome extension that fills job applications and shows how well each job matches your resume.</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="index.html#how">How it works</a></li>
+          <li><a href="index.html#pricing">Pricing</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Policies and support</h2>
+        <ul>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="refunds.html">Refund and Cancellation Policy</a></li>
+          <li><a href="contact.html">Contact: compressxdev@gmail.com</a></li>
+        </ul>
+      </div>
+      <p class="legal">© 2026 Rojan Sedhai, Lalitpur, Nepal. FitFill is made and sold by Rojan Sedhai. Payments are processed by Dodo Payments, the merchant of record for FitFill Pro purchases.</p>
+    </div>
+  </footer>
+</body>
+</html>
